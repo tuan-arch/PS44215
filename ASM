@@ -1,0 +1,7 @@
+def greet():
+    print("Chào mừng bạn đến với dự án PS44215!")
+
+if __name__ == "__main__":
+    greet()
+
+
